@@ -2942,5 +2942,13 @@
     "latitude": 26.8242,
     "longitude": 75.812202,
     "region": "Asia Pacific"
+  },
+  "TEZ": {
+    "city": "",
+    "country": "India",
+    "countryCode": "IN",
+    "latitude": 26.709101,
+    "longitude": 92.784698,
+    "region": "Asia Pacific"
   }
 }
